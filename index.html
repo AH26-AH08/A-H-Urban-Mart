@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A&H Urban Mart | Online Shopping Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Top Announcement -->
+    <div class="top-bar">
+        Welcome to A&H Urban Mart | Shop Everything in One Place!
+    </div>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            <h1>A&H <span>Urban Mart</span></h1>
+            <p>YOUR WORLD, YOUR SHOP</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Search for products...">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="header-icons">
+            <a href="#"><i class="far fa-user"></i> Account</a>
+
+            <a href="#cart-section">
+                <i class="fas fa-shopping-cart"></i>
+                Cart (<span id="cart-count">0</span>)
+    </a>
+</div>
+
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Shop</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h2>Everything You Need,<br>All in One Place!</h2>
+
+            <p>
+                Discover amazing products at amazing prices.
+                Make your shopping experience easier with us.
+            </p>
+
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="categories">
+
+        <h2>Shop By Categories</h2>
+        <p>Explore our wide range of products</p>
+
+        <div class="category-container">
+
+            <div class="category-card" data-category="Fashion">
+                <i class="fas fa-shirt"></i>
+                <h3>Fashion</h3>
+            </div>
+
+            <div class="category-card" data-category="Electronics">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Electronics</h3>
+            </div>
+
+            <div class="category-card" data-category="Beauty">
+                <i class="fas fa-spa"></i>
+                <h3>Beauty</h3>
+            </div>
+
+            <div class="category-card" data-category="Home & Living">
+                <i class="fas fa-couch"></i>
+                <h3>Home & Living</h3>
+            </div>
+
+            <div class="category-card" data-category="Shoes">
+                <i class="fas fa-shoe-prints"></i>
+                <h3>Shoes</h3>
+            </div>
+
+            <div class="category-card" data-category="Accessories">
+                <i class="fas fa-gem"></i>
+                <h3>Accessories</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="products">
+
+        <h2>Featured Products</h2>
+        <p>Discover our popular picks</p>
+<button id="all-products-btn" class="all-products-btn">
+    All Products
+</button>
+        <div class="product-container">
+
+            <div class="product-card" data-category="Electronics">
+                <div class="product-image">
+                   <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+     <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+          alt="Wireless Headphones">
+                </div>
+                <h3>Wireless Headphones</h3>
+                <p>Rs. 3,500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="Electronics">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                         alt="Smart Watch">
+                </div>
+                <h3>Smart Watch</h3>
+                <p>Rs. 4,500</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="Fashion">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+                         alt="Fashion Handbag">
+                </div>
+                <h3>Fashion Handbag</h3>
+                <p>Rs. 2,800</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="Shoes">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                         alt="Casual Sneakers">
+                </div>
+                <h3>Casual Sneakers</h3>
+                <p>Rs. 5,000</p>
+                <button>Add to Cart</button>
+            </div>
+<!-- Beauty Products -->
+<div class="product-card" data-category="Beauty">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500" alt="Skincare Kit">
+    </div>
+    <h3>Skincare Kit</h3>
+    <p>Rs. 2,500</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="product-card" data-category="Beauty">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500" alt="Makeup Set">
+    </div>
+    <h3>Makeup Set</h3>
+    <p>Rs. 3,200</p>
+    <button>Add to Cart</button>
+</div>
+
+<!-- Home & Living Products -->
+<div class="product-card" data-category="Home & Living">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500" alt="Decorative Lamp">
+    </div>
+    <h3>Decorative Lamp</h3>
+    <p>Rs. 4,000</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="product-card" data-category="Home & Living">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=500" alt="Cushion Set">
+    </div>
+    <h3>Cushion Set</h3>
+    <p>Rs. 1,800</p>
+    <button>Add to Cart</button>
+</div>
+
+<!-- Accessories Products -->
+<div class="product-card" data-category="Accessories">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500" alt="Sunglasses">
+    </div>
+    <h3>Sunglasses</h3>
+    <p>Rs. 2,000</p>
+    <button>Add to Cart</button>
+</div>
+
+<div class="product-card" data-category="Accessories">
+    <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=500" alt="Wallet">
+    </div>
+    <h3>Wallet</h3>
+    <p>Rs. 1,500</p>
+    <button>Add to Cart</button>
+</div>
+
+        </div>
+
+    </section>
+
+    <!-- Shopping Cart Section -->
+     
+<section id="cart-section" class="cart-section">
+
+    <h2>My Shopping Cart</h2>
+
+    <div id="cart-items">
+        <p>Your cart is currently empty.</p>
+    </div>
+
+    <div class="cart-total">
+        <h3>Total: Rs. <span id="cart-total">0</span></h3>
+    </div>
+
+    <button id="checkout-btn">Proceed to Checkout</button>
+
+</section>
+
+
+<!-- Checkout Section -->
+<section id="checkout-section" class="checkout-section">
+
+    <h2>Customer Checkout</h2>
+
+    <form id="checkout-form">
+
+        <label>Full Name</label>
+        <input type="text" id="customer-name"
+               placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="customer-email"
+               placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="customer-phone"
+               placeholder="Enter phone number" required>
+
+        <label>Delivery Address</label>
+        <textarea id="customer-address"
+                  placeholder="Enter your address"
+                  required></textarea>
+
+        <button type="submit">Place Order</button>
+
+    </form>
+
+</section>
+
+<!-- Account Section -->
+<section id="account-section" class="account-section">
+    <h2>My Account</h2>
+
+    <div class="account-box">
+        <h3>Login</h3>
+        <form id="login-form">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <div class="account-box">
+        <h3>Sign Up</h3>
+        <form id="signup-form">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Create a password" required>
+
+            <button type="submit">Create Account</button>
+        </form>
+    </div>
+</section>
+<!-- About Us -->
+
+    <section id="about" class="about">
+        <h2>About A&H Urban Mart</h2>
+        <p>
+            A&H Urban Mart is your one-stop online shopping destination.
+            We bring fashion, electronics, beauty, home products and
+            accessories together in one convenient place.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>A&H Urban Mart</h2>
+        <p>Your World, Your Shop.</p>
+        <p>Contact Us | Email: info@ahurbanmart.com</p>
+        <p>© 2026 A&H Urban Mart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
