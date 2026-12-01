@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">A&amp;H Urban Mart</title>
+  <desc id="desc">Your World, Your Shop. A clean blue gradient banner.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173b70"/>
+      <stop offset="1" stop-color="#3d6fa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="1050" cy="40" r="180" fill="#ffffff" opacity=".07"/>
+  <circle cx="1120" cy="270" r="130" fill="#ffffff" opacity=".06"/>
+  <text x="72" y="135" fill="#ffffff" font-family="Arial, sans-serif" font-size="62" font-weight="700">A&amp;H Urban Mart</text>
+  <text x="76" y="190" fill="#e7eff8" font-family="Arial, sans-serif" font-size="28" letter-spacing="3">YOUR WORLD, YOUR SHOP</text>
+</svg>
